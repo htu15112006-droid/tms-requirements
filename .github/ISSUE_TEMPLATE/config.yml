@@ -9,4 +9,8 @@ contact_links:
   - name: Câu hỏi về quy trình RE
     url: https://github.com/htu15112006-droid/tms-requirements/discussions
     about: Đặt câu hỏi về quy trình RE trong GitHub Discussions
-```[cite: 19, 20, 49]
+```[cite: 19, 20, 47]
+
+Dán xong và nhấn **Commit changes...** là bạn đã hoàn tất **toàn bộ 6 file**!
+
+Bây giờ bạn vào tab **Issues** → bấm **New issue** là sẽ thấy đủ **4 mẫu template** hiện ra (Feature Request, User Story, Bug Report, Change Request). Kiểm tra xong nhắn **"tiếp"** để mình hướng dẫn bước **tạo Labels** nhé!
