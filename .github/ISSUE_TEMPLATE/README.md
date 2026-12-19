@@ -7,6 +7,7 @@
 - **Mô hình:** Hybrid (upfront planning + Agile/Scrum)
 
 ## Cấu trúc quản lý yêu cầu
+
 ### Phân cấp yêu cầu
 - **NEED**: Milestone (vd: NEED-01: Tự động hóa đăng ký môn)
 - **FEAT**: Label `feature` + Epic issue
@@ -28,5 +29,8 @@
 - Mỗi PR (Pull Request) phải mention ít nhất 1 issue.
 
 ### Liên kết nhanh
-- [Kanban Board](https://github.com/.../projects/1)
-- [Issue Templates](https://github.com/.../issues/new/choose)
+- [Kanban Board](https://github.com/htu15112006-droid/tms-requirements/projects/1)
+- [Issue Templates](https://github.com/htu15112006-droid/tms-requirements/issues/new/choose)
+```[cite: 15, 16, 47]
+
+Dán xong và nhấn **Commit changes...** thì bảo mình gửi **File 2/6 (`feature-request.md`)** nhé!
